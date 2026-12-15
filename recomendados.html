@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Produtos Recomendados — Garimpo Network</title>
+<meta name="description" content="Produtos selecionados no Mercado Livre e na SHEIN, com aviso claro de indicação remunerada, e trilha simples para aprender a indicar produtos usando inteligência artificial.">
+<style>
+:root{--bg:#0a0a0a;--card:#141414;--gold:#f5b800;--text:#fff;--muted:#cfcfcf;--line:#2a2a2a}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text)}
+.wrap{max-width:1080px;margin:auto;padding:24px}
+h1{font-size:2.3rem;margin:.3em 0}h2{margin-top:44px}h1 span,h2 span{color:var(--gold)}
+p,li{color:var(--muted);line-height:1.55}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.nav a{color:var(--gold);border:1px solid var(--gold);border-radius:999px;padding:8px 14px;text-decoration:none;font-size:.92rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;overflow:hidden}
+.card h3{margin:.4em 0}.tag{color:var(--gold);font-size:.82rem;text-transform:uppercase;letter-spacing:.06em}
+.photo{height:190px;border-radius:12px;display:flex;align-items:flex-end;padding:14px;font-weight:bold;color:#111;background:linear-gradient(145deg,#f5b800,#fff3c4 55%,#b8860b)}
+.photo.shein{background:linear-gradient(145deg,#fff,#ffd6e7 55%,#f5b800)}
+.photo small{background:rgba(255,255,255,.88);padding:6px 9px;border-radius:999px;color:#111}
+.price{font-size:1.45rem;color:var(--gold);font-weight:bold;margin:.35em 0}
+.btn{display:block;text-align:center;background:var(--gold);color:#000;font-weight:bold;text-decoration:none;padding:14px;border-radius:12px;margin-top:12px}
+.btn2{display:block;text-align:center;border:1px solid var(--gold);color:var(--gold);text-decoration:none;padding:12px;border-radius:12px;margin-top:8px}
+details{background:#101010;border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:12px}
+summary{cursor:pointer;color:var(--gold);font-weight:bold}
+.prompt{background:#000;border:1px dashed #444;border-radius:10px;padding:14px;color:#eee;font-size:.95rem;white-space:pre-wrap}
+.note{border:1px dashed var(--gold);border-radius:12px;padding:16px;background:#111}
+.hero{border:1px solid var(--line);border-radius:18px;padding:24px;background:linear-gradient(135deg,#141414,#0a0a0a)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}.step b{color:var(--gold);font-size:1.5rem}
+footer{color:var(--muted);text-align:center;padding:32px}small{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p><a href="index.html" style="color:var(--gold)">Garimpo Network</a> · <a href="prompts.html" style="color:var(--gold)">Banco de Prompts</a></p>
+
+<div class="hero">
+<h1>Produtos <span>recomendados</span></h1>
+<p>Uma seleção pequena, feita com critério: produto conhecido, boa avaliação, preço que faz sentido e uso fácil de mostrar em vídeo curto. Nada de encher a página: poucos itens, bem escolhidos, para você decidir sem confusão.</p>
+<div class="note">
+<p><strong>Aviso claro:</strong> os botões desta página são links de indicação remunerada. Se você comprar por aqui, a Garimpo Network pode receber uma comissão da loja, <strong>sem custo extra para você</strong>. Preço, frete, prazo e disponibilidade mudam: confira tudo na loja antes de pagar. A compra, a entrega e a troca são responsabilidade da loja e do vendedor.</p>
+</div>
+</div>
+
+<nav class="nav">
+<a href="#mercado-livre">Mercado Livre</a><a href="#shein">SHEIN</a><a href="#como-escolhemos">Como escolhemos</a><a href="#aprenda">Aprenda o simples primeiro</a><a href="#ia">Usando IA sem complicar</a>
+</nav>
+
+<h2 id="mercado-livre">Mercado <span>Livre</span></h2>
+<p>Preços vistos em 13/12/2026. Confira o valor atual no anúncio.</p>
+<div class="grid">
+<section class="card">
+<div class="photo"><small>Foto real do produto entra aqui</small></div>
+<p class="tag">Beleza · Mercado Livre</p>
+<h3>Elseve Óleo Extraordinário 100ml</h3>
+<p>Para cabelo ressecado e sem brilho: poucas gotas, demonstração rápida e resultado visível no vídeo.</p>
+<p><strong>4,9</strong> · mais de 250 mil vendidos</p>
+<p class="price">R$36,14</p>
+<a class="btn" href="#recomendado-ml-elseve" rel="sponsored noopener">Ver na loja</a>
+</section>
+
+<section class="card">
+<div class="photo"><small>Foto real do produto entra aqui</small></div>
+<p class="tag">Casa · Mercado Livre</p>
+<h3>Kit 10 potes de vidro herméticos 640ml</h3>
+<p>Geladeira e despensa organizadas, comida visível e menos desperdício. Antes e depois que se explica sozinho.</p>
+<p><strong>4,9</strong> · organização da cozinha</p>
+<p class="price">R$100,00</p>
+<a class="btn" href="#recomendado-ml-potes" rel="sponsored noopener">Ver na loja</a>
+</section>
+
+<section class="card">
+<div class="photo"><small>Foto real do produto entra aqui</small></div>
+<p class="tag">Pet · Mercado Livre</p>
+<h3>Tapete higiênico Biosec, 50 unidades</h3>
+<p>Compra de reposição para quem tem cachorro em casa: pacote grande e custo por unidade fácil de comparar.</p>
+<p><strong>4,5</strong> · mais de 100 mil vendidos</p>
+<p class="price">R$44,69</p>
+<a class="btn" href="#recomendado-ml-biosec" rel="sponsored noopener">Ver na loja</a>
+</section>
+</div>
+
+<h2 id="shein">SHEIN</h2>
+<p>Preços vistos em 13/12/2026. Confira o valor atual, o frete e o prazo na loja.</p>
+<div class="grid">
+<section class="card">
+<div class="photo shein"><small>Foto real do produto entra aqui</small></div>
+<p class="tag">Beleza · SHEIN</p>
+<h3>SHEGLAM Blush Líquido Love Cake</h3>
+<p>Maquiagem de aplicação rápida, feita para mostrar cor e acabamento em poucos segundos de vídeo.</p>
+<p>Marca conhecida da própria loja</p>
+<p class="price">R$30,95</p>
+<a class="btn" href="#recomendado-shein-blush" rel="sponsored noopener">Ver na loja</a>
+</section>
+
+<section class="card">
+<div class="photo shein"><small>Foto real do produto entra aqui</small></div>
+<p class="tag">Casa · SHEIN</p>
+<h3>Kit 4 organizadores para gavetas</h3>
+<p>Gaveta bagunçada virando gaveta arrumada: o tipo de transformação simples que prende o olhar.</p>
+<p><strong>4,83/5</strong> nas avaliações recentes</p>
+<p class="price">R$19,28</p>
+<a class="btn" href="#recomendado-shein-colmeia" rel="sponsored noopener">Ver na loja</a>
+</section>
+
+<section class="card">
+<div class="photo shein"><small>Foto real do produto entra aqui</small></div>
+<p class="tag">Pet · SHEIN</p>
+<h3>Brinquedo abacate para gatos</h3>
+<p>Preço baixo, uso divertido e vídeo fácil: o gato brincando mostra o produto melhor que qualquer texto.</p>
+<p>Mais de 1,2 mil vendidos</p>
+<p class="price">R$8,99</p>
+<a class="btn" href="#recomendado-shein-abacate" rel="sponsored noopener">Ver na loja</a>
+</section>
+</div>
+
+<h2 id="como-escolhemos">Como <span>escolhemos</span></h2>
+<div class="steps">
+<section class="step"><b>1</b><h3>Produto que resolve</h3><p>Uso claro, benefício fácil de mostrar e nada de promessa exagerada.</p></section>
+<section class="step"><b>2</b><h3>Prova de compra</h3><p>Boa avaliação, volume de vendas e comentários recentes de quem comprou.</p></section>
+<section class="step"><b>3</b><h3>Vendedor e entrega</h3><p>Reputação, prazo e preço final com frete conferidos antes de indicar.</p></section>
+<section class="step"><b>4</b><h3>Preço conferido</h3><p>O valor da página é referência da data indicada. O preço válido é o da loja.</p></section>
+</div>
+
+<h2 id="aprenda">Aprenda o <span>simples primeiro</span></h2>
+<p>Antes de pensar em agente avançado, aprenda o básico bem feito: escolher um produto, mostrar o uso e indicar com honestidade. É esse caminho simples que a Garimpo ensina primeiro.</p>
+<div class="steps">
+<section class="step"><b>1</b><h3>Escolha um produto</h3><p>Comece por algo que você conhece, usa ou consegue demonstrar sem fingir.</p></section>
+<section class="step"><b>2</b><h3>Confira antes de indicar</h3><p>Nota, vendas, comentários, reputação do vendedor, frete e prazo de entrega.</p></section>
+<section class="step"><b>3</b><h3>Mostre em vídeo curto</h3><p>Problema, produto na mão, demonstração e resultado. Uma chamada só no final.</p></section>
+<section class="step"><b>4</b><h3>Avise e acompanhe</h3><p>Diga que o link pode gerar comissão, sem custo extra para quem compra. Depois observe cliques, perguntas e vendas para melhorar.</p></section>
+</div>
+<p><strong>Sem promessa de ganho:</strong> indicar produtos pode gerar comissão quando a compra acontece pelas regras da loja, mas resultado depende de constância, confiança e qualidade do conteúdo. Ninguém pode garantir venda.</p>
+
+<div class="grid">
+<section class="card">
+<p class="tag">Material grátis</p>
+<h3>Checklist de primeira indicação</h3>
+<p>O passo a passo simples para escolher, conferir e postar seu primeiro produto sem travar.</p>
+<details><summary>Abrir o checklist</summary><p class="prompt">1. Escolha um produto que resolve um problema visível.
+2. Confira nota, vendas, comentários, vendedor, frete e prazo.
+3. Grave 20 a 35 segundos: problema, demonstração e benefício.
+4. Poste com o link e o aviso de indicação remunerada.
+5. Responda comentários com honestidade e anote o que perguntaram.
+6. Repita melhorando um ponto por vez.</p></details>
+</section>
+
+<section class="card">
+<p class="tag">Material de apoio</p>
+<h3>Kit Primeira Indicação</h3>
+<p>Prompts e roteiros para escolher produto, gravar vídeo curto, escrever legenda e responder objeções.</p>
+<a class="btn" href="#pagamento-kit-primeira-indicacao">Quero o kit</a>
+<a class="btn2" href="https://wa.me/5534998691386?text=Quero%20aprender%20o%20simples%20primeiro%3A%20indicar%20produtos%20com%20IA">Perguntar no WhatsApp</a>
+</section>
+
+<section class="card">
+<p class="tag">Depois do básico</p>
+<h3>Do simples ao agente</h3>
+<p>Quando o básico estiver rodando, aí sim faz sentido automatizar respostas, catálogo e acompanhamento com um agente pessoal.</p>
+<a class="btn2" href="prompts.html#agente">Ver prompts de agente pessoal</a>
+<a class="btn2" href="index.html">Conhecer o serviço Garimpo</a>
+</section>
+</div>
+
+<h2 id="ia">Usando IA <span>sem complicar</span></h2>
+<p>Você não precisa começar pelo avançado. Use a inteligência artificial como ajudante de roteiro, legenda e organização, sempre conferindo preço e informação antes de postar.</p>
+<div class="grid">
+<section class="card">
+<p class="tag">Prompt grátis</p>
+<h3>Roteiro de vídeo de produto</h3>
+<details><summary>Copiar prompt grátis</summary><p class="prompt">Crie um roteiro de vídeo vertical de 25 a 35 segundos para indicar [produto] para [público]. Estrutura: gancho com o problema nos 3 primeiros segundos, produto real na mão, demonstração simples, prova que eu possa conferir e uma chamada final para ver o link. Não invente preço, nota nem benefício que eu não confirmei.</p></details>
+</section>
+
+<section class="card">
+<p class="tag">Prompt grátis</p>
+<h3>Legenda honesta</h3>
+<details><summary>Copiar prompt grátis</summary><p class="prompt">Escreva uma legenda curta para [produto]. Diga para quem serve, o benefício principal e que preço e prazo devem ser conferidos na loja. Inclua o aviso: “Link de indicação remunerada: posso receber comissão da loja, sem custo extra para você.” Termine com uma pergunta simples para gerar comentário.</p></details>
+</section>
+
+<section class="card">
+<p class="tag">Prompt grátis</p>
+<h3>Conferência antes de postar</h3>
+<details><summary>Copiar prompt grátis</summary><p class="prompt">Vou te passar os dados de um produto: nota, vendas, comentários, vendedor, preço, frete e prazo. Monte uma conferência simples dizendo o que está bom, o que está fraco e o que eu preciso verificar antes de indicar. Não aprove produto sem prova suficiente.</p></details>
+</section>
+</div>
+
+<h2>Perguntas <span>frequentes</span></h2>
+<p><strong>Comprar pelo link custa mais caro?</strong> Não. A comissão, quando existe, é paga pela loja pelas regras dela.</p>
+<p><strong>Quem entrega o produto?</strong> A loja e o vendedor do anúncio. A Garimpo indica e ensina; não guarda estoque desses itens.</p>
+<p><strong>Posso começar sem saber IA?</strong> Sim. A trilha começa pelo simples: escolher, conferir, mostrar e avisar. A IA entra como ajuda de roteiro e legenda.</p>
+<p><strong>Preciso de agente avançado para começar?</strong> Não. Agente é etapa posterior, para quando já existe rotina, conversa e conteúdo funcionando.</p>
+</div>
+<footer>Garimpo Network — Conceição das Alagoas/MG — WhatsApp (34) 99869-1386</footer>
+</body>
+</html>
