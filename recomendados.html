@@ -30,11 +30,24 @@ summary{cursor:pointer;color:var(--gold);font-weight:bold}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
 .step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}.step b{color:var(--gold);font-size:1.5rem}
 footer{color:var(--muted);text-align:center;padding:32px}small{color:var(--muted)}
+
+/* Menu principal Garimpo — mesmo em todas as páginas */
+.gn-header{position:sticky;top:0;z-index:50;background:rgba(10,10,10,.96);border-bottom:1px solid #2a2a2a;padding:12px 18px 10px;text-align:center}
+.gn-logo{display:inline-block;color:#fff;font-size:22px;font-weight:bold;letter-spacing:2px;text-decoration:none;margin-bottom:8px}
+.gn-logo span{color:#f5b800}
+.gn-menu{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 6px;max-width:1120px;margin:auto}
+.gn-menu a{color:#fff;text-decoration:none;font-size:15px;font-weight:bold;padding:8px 11px;border-radius:999px;white-space:nowrap}
+.gn-menu a:hover,.gn-menu a:focus{color:#f5b800;outline:1px solid #f5b800}
+.gn-menu a.gn-active{color:#f5b800;text-decoration:underline;text-underline-offset:5px}
+.gn-menu a.gn-whats{background:#f5b800;color:#0a0a0a}
+.gn-menu a.gn-whats:hover,.gn-menu a.gn-whats:focus{color:#0a0a0a;filter:brightness(1.08)}
+section[id]{scroll-margin-top:118px}
+@media(max-width:760px){.gn-header{padding:10px 8px 8px;text-align:left}.gn-logo{font-size:18px;margin:0 8px 6px}.gn-menu{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}.gn-menu::-webkit-scrollbar{display:none}.gn-menu a{font-size:14px;padding:8px 10px}section[id]{scroll-margin-top:104px}}
 </style>
 </head>
 <body>
+<header class="gn-header"><a class="gn-logo" href="index.html" aria-label="Garimpo Network — Início">GARIMPO <span>NETWORK</span></a><nav class="gn-menu" aria-label="Menu principal"><a href="index.html">Início</a><a href="index.html#planos">Planos</a><a href="prompts.html">Banco de Prompts</a><a href="recomendados.html" class="gn-active" aria-current="page">Recomendados</a><a href="index.html#case-npk">Case NPK</a><a href="index.html#como-funciona">Como Funciona</a><a href="index.html#faq">FAQ</a><a href="https://wa.me/5534998691386?text=Quero%20conhecer%20os%20planos%20da%20Garimpo%20Network" class="gn-whats">WhatsApp</a></nav></header>
 <div class="wrap">
-<p><a href="index.html" style="color:var(--gold)">Garimpo Network</a> · <a href="prompts.html" style="color:var(--gold)">Banco de Prompts</a></p>
 
 <div class="hero">
 <h1>Produtos <span>recomendados</span></h1>
