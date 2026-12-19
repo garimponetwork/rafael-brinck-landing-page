@@ -1,0 +1,50 @@
+{
+  "pt": {
+    "home": "Início",
+    "sponsors": "Patrocínios",
+    "faq": "FAQ",
+    "hero": "IA, automação, lojas e tráfego para seu negócio vender",
+    "sub": "Soluções digitais remotas de Conceição das Alagoas/MG para todo o Brasil. Atendimento e entrega no Brasil, preços em BRL.",
+    "plan": "Contratar um plano",
+    "library": "Biblioteca de Prompts — R$ 29,90",
+    "sponsor_title": "Patrocínios e Mídia Kit",
+    "sponsor": "Formatos de divulgação com escopo fechado, contrato simples e pagamento antecipado. Peça uma proposta no WhatsApp.",
+    "faq_title": "Perguntas frequentes",
+    "q1": "O atendimento é no Brasil?",
+    "a1": "Sim. Operação em Conceição das Alagoas/MG, atendimento remoto nacional e checkout em BRL pelo Mercado Pago.",
+    "q2": "Como peço patrocínio?",
+    "a2": "Chame no WhatsApp, informe objetivo, região e período. A proposta fecha escopo e valor antes da publicação."
+  },
+  "en": {
+    "home": "Home",
+    "sponsors": "Sponsorships",
+    "faq": "FAQ",
+    "hero": "AI, automation, online stores and traffic to help your business sell",
+    "sub": "Remote digital solutions from Conceição das Alagoas, MG, for people and businesses across Brazil. Service and delivery are in Brazil; prices are in BRL.",
+    "plan": "Choose a plan",
+    "library": "Prompt Library — BRL 29.90",
+    "sponsor_title": "Sponsorships and Media Kit",
+    "sponsor": "Advertising formats with a closed scope, a simple contract and upfront payment. Request a proposal on WhatsApp.",
+    "faq_title": "Frequently asked questions",
+    "q1": "Is service provided in Brazil?",
+    "a1": "Yes. We operate from Conceição das Alagoas, MG, serve clients remotely across Brazil, and checkout is in BRL through Mercado Pago.",
+    "q2": "How do I request sponsorship?",
+    "a2": "Message us on WhatsApp with your goal, region and preferred period. Scope and price are confirmed before publication."
+  },
+  "es": {
+    "home": "Inicio",
+    "sponsors": "Patrocinios",
+    "faq": "Preguntas frecuentes",
+    "hero": "IA, automatización, tiendas y tráfico para que tu negocio venda",
+    "sub": "Soluciones digitales remotas desde Conceição das Alagoas, MG, para personas y empresas en todo Brasil. Atención y entrega en Brasil; precios en BRL.",
+    "plan": "Contratar un plan",
+    "library": "Biblioteca de Prompts — BRL 29,90",
+    "sponsor_title": "Patrocinios y Media Kit",
+    "sponsor": "Formatos publicitarios con alcance cerrado, contrato simple y pago anticipado. Pide una propuesta por WhatsApp.",
+    "faq_title": "Preguntas frecuentes",
+    "q1": "¿La atención es en Brasil?",
+    "a1": "Sí. Operamos desde Conceição das Alagoas, MG, atendemos a distancia en todo Brasil y el pago es en BRL por Mercado Pago.",
+    "q2": "¿Cómo pido un patrocinio?",
+    "a2": "Escríbenos por WhatsApp con tu objetivo, región y período. El alcance y el precio se confirman antes de publicar."
+  }
+}
